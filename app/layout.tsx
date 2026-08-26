@@ -1,29 +1,30 @@
 import type { Metadata } from 'next'
-import { DM_Sans, Space_Grotesk } from 'next/font/google'
+import { Inter, Space_Grotesk } from 'next/font/google'
 import './globals.css'
 
-const dmSans = DM_Sans({
+const inter = Inter({
   subsets: ['latin'],
-  variable: '--font-dm-sans',
-  weight: ['300', '400', '500', '600', '700'],
+  display: 'swap',
+  variable: '--font-inter',
 })
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
+  display: 'swap',
   variable: '--font-space-grotesk',
-  weight: ['400', '500', '600', '700'],
 })
 
 export const metadata: Metadata = {
-  title: 'PlatoLabs — Where Rehab Meets Intelligence',
-  description: 'PlatoLabs is building wearable intelligence for rehabilitation, recovery, and human performance.',
+  title: 'PlatoLabs',
+  description:
+    'PL1 is a wearable IMU sensor that reads movement in real time, giving practitioners and the people they work with objective feedback through recovery, training and performance.',
   icons: {
     icon: '/logo.png',
     apple: '/logo.png',
   },
   openGraph: {
     title: 'PlatoLabs',
-    description: 'Wearable intelligence for rehabilitation and human performance.',
+    description: 'Wearable intelligence for human movement.',
     type: 'website',
   },
 }
@@ -34,7 +35,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${dmSans.variable} ${spaceGrotesk.variable}`}>
+    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
       <body>{children}</body>
     </html>
   )
