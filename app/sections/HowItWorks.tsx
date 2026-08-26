@@ -13,7 +13,7 @@ const STEPS = [
   {
     n: 'Step 02',
     title: 'Do the exercise',
-    body: 'Work through it as normal. The sensors track orientation continuously, through every repetition.',
+    body: 'Perform the prescribed physiotherapy movements. The sensors track orientation continuously, through every repetition.',
   },
   {
     n: 'Step 03',

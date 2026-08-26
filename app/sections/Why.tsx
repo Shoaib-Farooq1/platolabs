@@ -7,16 +7,17 @@ export function Why() {
         <Reveal>
           <div className="center-block" style={{ marginBlockEnd: 0 }}>
             <span className="eyebrow">The problem</span>
-            <h2 className="section-head">Most movement goes unmeasured</h2>
+            <h2 className="section-head">Recorded, but not measured</h2>
             <p className="lede">
-              Between sessions, technique is invisible. Progress gets described from memory
-              instead of recorded, so drift goes unnoticed until it matters.
+              Sessions get written up, but rarely benchmarked. Notes capture what was done, not how
+              well it was done, and without an objective reading to compare against, changes in
+              range and symmetry go unnoticed until they matter.
             </p>
           </div>
         </Reveal>
 
         <Reveal delay={0.1}>
-          <p className="strapline">Objective measurement, not recall</p>
+          <p className="strapline">Benchmarked, not just noted</p>
         </Reveal>
       </div>
     </section>

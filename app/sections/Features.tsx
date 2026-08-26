@@ -31,9 +31,10 @@ export function Features() {
         <Reveal>
           <div className="center-block">
             <span className="eyebrow">The hardware</span>
-            <h2 className="section-head">What is inside PL1</h2>
+            <h2 className="section-head">What&apos;s included</h2>
             <p className="lede">
-              PL1 is the hardware: sensor units worn on both limbs at once, streaming to the clinician app.
+              Sensor units worn on both limbs at once, streaming to the clinician app. We are
+              still adding to what PL1 measures.
             </p>
           </div>
         </Reveal>
