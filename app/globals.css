@@ -363,11 +363,12 @@ button, input, textarea, select { font: inherit; color: inherit; }
   filter: drop-shadow(0 34px 34px rgb(28 32 36 / 0.22));
 }
 
-.float { animation: float 8s ease-in-out infinite; }
+.float { animation: float 8.5s ease-in-out infinite; }
 
+/* Travel is ~3.6% of the render's height, roughly double the original drift. */
 @keyframes float {
-  0%, 100% { transform: translateY(-0.6%); }
-  50%      { transform: translateY(1.2%); }
+  0%, 100% { transform: translateY(-1.2%); }
+  50%      { transform: translateY(2.4%); }
 }
 
 /* ─── Split + head/body layouts ───────────────────────────────────────────── */
