@@ -23,7 +23,7 @@ export function SiteHeader() {
   return (
     <header className="site-header" data-scrolled={scrolled}>
       <div className="shell header-inner">
-        <a href="#top" className="wordmark" aria-label="PlatoLabs — home">
+        <a href="#top" className="wordmark" aria-label="PlatoLabs home">
           <Image src="/logo.png" alt="" width={72} height={64} />
           <span className="wordmark-text">PlatoLabs</span>
         </a>

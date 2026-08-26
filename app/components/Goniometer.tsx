@@ -16,9 +16,9 @@ const LIMBS = {
 
 type Limb = keyof typeof LIMBS
 
-/** The uninvolved limb's range, which the symmetry index is measured against. */
+/** The healthy limb's range, which the injured one is compared against. */
 const BENCHMARK = LIMBS.healthy.ceiling
-/** The symmetry threshold the app flags against. */
+/** Below this share of the healthy limb, the app flags a real deficit. */
 const THRESHOLD = 90
 /** How far past the ceiling the handle may be pushed before it stops dead. */
 const OVERPULL = 35
@@ -39,7 +39,7 @@ function arcPath(deg: number, r: number) {
 /**
  * A working goniometer. Pick a limb and drag the arm: it drops freely to full
  * extension, but coming up it stops at that limb's available range and resists
- * being pushed further — which is the deficit PL1 is there to measure.
+ * being pushed further. That gap is the deficit PL1 is there to measure.
  */
 export function Goniometer() {
   const [limb, setLimb] = useState<Limb>('injured')
@@ -148,7 +148,7 @@ export function Goniometer() {
           {/* One interpolated string: multiple text children would split the node
               and trip hydration. */}
           <title id={labelId}>
-            {`Goniometer showing ${angle.toFixed(1)} degrees on the ${LIMBS[limb].label.toLowerCase()}, which reaches ${ceiling} degrees, against a ${BENCHMARK} degree benchmark — a limb symmetry index of ${lsi} percent`}
+            {`Goniometer showing ${angle.toFixed(1)} degrees on the ${LIMBS[limb].label.toLowerCase()}, which reaches ${ceiling} degrees. That is ${lsi} percent of the healthy limb's ${BENCHMARK} degrees.`}
           </title>
 
           {/* degree ticks every 15° */}
@@ -185,7 +185,7 @@ export function Goniometer() {
             fontSize="12"
             fill="var(--ink-mute)"
           >
-            Uninvolved {BENCHMARK}°
+            Healthy limb {BENCHMARK}°
           </text>
 
           {/* baseline */}
@@ -263,7 +263,7 @@ export function Goniometer() {
             aria-valuetext={
               atEnd
                 ? `${angle.toFixed(1)} degrees, end of available range`
-                : `${angle.toFixed(1)} degrees, symmetry ${lsi} percent`
+                : `${angle.toFixed(1)} degrees, ${lsi} percent of the healthy limb`
             }
             onKeyDown={onKeyDown}
           >
@@ -287,11 +287,12 @@ export function Goniometer() {
         <p style={{ color: 'var(--ink-mute)', fontSize: '0.8125rem' }}>Measured range of motion</p>
 
         <p className="gonio-lsi" style={{ marginBlockStart: '1.25rem' }}>
-          {lsi}% <span style={{ fontSize: '0.875rem', color: 'var(--ink-mute)' }}>LSI</span>
+          {lsi}%{' '}
+          <span style={{ fontSize: '0.875rem', color: 'var(--ink-mute)' }}>of the healthy limb</span>
         </p>
 
         <span className="gonio-verdict">
-          {pass ? `Within the ${THRESHOLD}% threshold` : `${deficit.toFixed(0)}° deficit`}
+          {pass ? 'Close enough to count as matched' : `${deficit.toFixed(0)}° short of the healthy limb`}
         </span>
 
         <div className="gonio-presets" role="group" aria-label="Which limb to measure">
@@ -310,9 +311,10 @@ export function Goniometer() {
         </div>
 
         <p className="gonio-meta">
-          The {LIMBS[limb].label.toLowerCase()} extends fully, but only comes up to {ceiling}°.
-          Benchmark is the uninvolved limb at {BENCHMARK}°, and anything under {THRESHOLD}% is a
-          deficit rather than rep-to-rep variation.
+          The {LIMBS[limb].label.toLowerCase()} straightens fully but only comes up to {ceiling}°.
+          The healthy limb reaches {BENCHMARK}°. Clinics generally treat anything under{' '}
+          {THRESHOLD}% of the healthy side as a real deficit rather than normal variation between
+          repetitions.
         </p>
       </div>
     </div>

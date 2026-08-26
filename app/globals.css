@@ -2,7 +2,7 @@
 
 /* ─── Design tokens ───────────────────────────────────────────────────────── */
 :root {
-  /* Paper — warm and calm; clinical without being sterile white */
+  /* Paper: warm and calm, clinical without being sterile white */
   --paper:        #eceae5;
   --paper-warm:   #f2f1ed;
   --paper-deep:   #e2dfd8;
@@ -358,7 +358,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
   position: relative;
   z-index: 1;
   inline-size: 100%;
-  max-inline-size: 40rem;
+  max-inline-size: 34rem;
   height: auto;
   filter: drop-shadow(0 34px 34px rgb(28 32 36 / 0.22));
 }
@@ -498,7 +498,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .media-body[role='button']:focus-visible { outline: 2px solid var(--teal-ink); outline-offset: -3px; }
 
 /* A synced pair: the movement, with the app's reading laid over it.
-   Both videos are region-cropped, so they fill their boxes exactly — no
+   Both videos are region-cropped, so they fill their boxes exactly, with no
    letterboxing seam between the footage and the card edge. */
 .media-body.synced {
   aspect-ratio: auto;
@@ -658,7 +658,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
   margin-inline: auto;
 }
 
-/* Two tiles, so never more than two columns — a third empty column is what
+/* Two tiles, so never more than two columns. A third empty column is what
    pushed the pair off-centre. */
 @media (min-width: 46rem) {
   .mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 64rem; }

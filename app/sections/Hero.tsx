@@ -7,7 +7,7 @@ export function Hero() {
       <div className="shell">
         <div className="hero-copy">
           <Reveal>
-            <span className="eyebrow">PL1 — Wearable form tracking</span>
+            <span className="eyebrow">Meet PL1</span>
           </Reveal>
 
           <Reveal delay={0.08}>
@@ -16,7 +16,8 @@ export function Hero() {
 
           <Reveal delay={0.16}>
             <p className="lede">
-              A wearable sensor that turns movement into objective data — live, wherever the work happens.
+              PL1 is a wearable sensor that turns movement into objective data, live, wherever the
+              work happens.
             </p>
           </Reveal>
 
@@ -30,7 +31,7 @@ export function Hero() {
                   See how it works
                 </a>
               </div>
-              <p className="hero-note">In development — early access for clinics and researchers.</p>
+              <p className="hero-note">In development. Early access for clinics and researchers.</p>
             </div>
           </Reveal>
         </div>
@@ -39,10 +40,10 @@ export function Hero() {
           <div className="hero-stage">
             <Image
               src="/renders/pl1-angle.png"
-              alt="The PL1 wearable sensor: a compact matt-black unit with a teal indicator ring and a USB-C port."
+              alt="The PL1 wearable sensor, a compact matt black unit with a teal indicator ring and a USB-C port."
               width={1263}
               height={1022}
-              sizes="(max-width: 60rem) 90vw, 40rem"
+              sizes="(max-width: 60rem) 80vw, 34rem"
               className="float"
               loading="eager"
               fetchPriority="high"

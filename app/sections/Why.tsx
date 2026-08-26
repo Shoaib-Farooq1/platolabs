@@ -10,7 +10,7 @@ export function Why() {
             <h2 className="section-head">Most movement goes unmeasured</h2>
             <p className="lede">
               Between sessions, technique is invisible. Progress gets described from memory
-              instead of recorded — so drift goes unnoticed until it matters.
+              instead of recorded, so drift goes unnoticed until it matters.
             </p>
           </div>
         </Reveal>

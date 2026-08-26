@@ -62,7 +62,7 @@ type SyncedTileProps = {
  * the app's reading insetted over it. The inset is nudged back onto `offset`
  * continuously so the pair stays locked through every loop.
  *
- * Load the page with `?cal=1` to tune `offset` live — hover a tile and use the
+ * Load the page with `?cal=1` to tune `offset` live. Hover a tile and use the
  * left/right arrow keys; the value shows in the corner.
  */
 export function SyncedTile({
@@ -193,7 +193,7 @@ export function SyncedTile({
         ) : null}
 
         {calibrating && inset ? (
-          <span className="synced-cal">offset {liveOffset.toFixed(2)}s — ← →</span>
+          <span className="synced-cal">offset {liveOffset.toFixed(2)}s (← →)</span>
         ) : null}
 
         <span className="media-scrim" data-playing={playing} aria-hidden="true">

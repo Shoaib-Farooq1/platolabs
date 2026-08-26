@@ -6,10 +6,10 @@ import { Reveal } from '../components/Reveal'
 const STEPS: DemoStep[] = [
   { at: 0, label: 'Open a patient and their prescribed exercises' },
   { at: 2.0, label: 'Sensor placement, three session modes, and past readings' },
-  { at: 4.83, label: 'Bicep curl trend — symmetry and range across sessions' },
+  { at: 4.83, label: 'Bicep curl trend: symmetry and range across sessions' },
   { at: 8.0, label: 'Leg extension, set up the same way' },
-  { at: 11.33, label: 'Leg extension trend — watching the deficit close' },
-  { at: 14.83, label: 'Add a new referral — ACL tear' },
+  { at: 11.33, label: 'Leg extension trend: watching the deficit close' },
+  { at: 14.83, label: 'Add a new referral for an ACL tear' },
 ]
 
 export function AppDemo() {
@@ -21,7 +21,7 @@ export function AppDemo() {
             <span className="eyebrow">The clinician app</span>
             <h2 className="section-head">See it in action</h2>
             <p className="lede">
-              Open a patient, run a session, read the trend, add the next referral — on the iPad
+              Open a patient, run a session, read the trend, add the next referral. All on the iPad
               already in the room.
             </p>
           </div>

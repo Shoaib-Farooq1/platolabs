@@ -35,7 +35,7 @@ type MediaTileProps = {
 
 /**
  * A showcase tile. Clips sit paused behind a scrim and play on hover, focus or
- * tap — so the grid reads as still rather than six things moving at once.
+ * tap, so the grid reads as still rather than six things moving at once.
  */
 export function MediaTile({ src, webm, pending, title, note }: MediaTileProps) {
   const videoRef = useRef<HTMLVideoElement>(null)

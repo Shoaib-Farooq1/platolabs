@@ -17,14 +17,14 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   title: 'PlatoLabs',
   description:
-    'PL1 is a wearable IMU sensor that reads movement in real time, giving practitioners and the people they work with objective feedback through recovery, training and performance.',
+    'PL1 is a wearable sensor that measures exercise movement in real time, giving clinics and patients objective feedback through recovery, training and performance.',
   icons: {
     icon: '/logo.png',
     apple: '/logo.png',
   },
   openGraph: {
     title: 'PlatoLabs',
-    description: 'Wearable intelligence for human movement.',
+    description: 'PL1 is a wearable sensor that makes exercise movement measurable.',
     type: 'website',
   },
 }

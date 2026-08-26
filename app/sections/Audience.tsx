@@ -28,7 +28,7 @@ export function Audience() {
         <Reveal>
           <div className="center-block">
             <span className="eyebrow">Who it&apos;s for</span>
-            <h2 className="section-head">Both sides of the exercise</h2>
+            <h2 className="section-head">Clinicians and their patients</h2>
           </div>
         </Reveal>
 

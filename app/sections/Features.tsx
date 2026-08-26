@@ -2,10 +2,26 @@ import Image from 'next/image'
 import { Reveal } from '../components/Reveal'
 
 const FEATURES = [
-  { tag: 'IMU', title: 'Inertial sensing', body: 'Orientation and motion captured continuously. No cameras, no line of sight.' },
-  { tag: 'ML', title: 'Form analysis', body: 'Joint angle, repetitions and limb symmetry read as the movement happens.' },
-  { tag: 'BLE', title: 'Bluetooth Low Energy', body: 'Pairs straight to the clinician app and streams live.' },
-  { tag: 'LOG', title: 'Session history', body: 'Every session stored against the patient record for review.' },
+  {
+    tag: 'Motion',
+    title: 'Movement sensing',
+    body: 'Orientation and movement captured continuously. No cameras and no line of sight required.',
+  },
+  {
+    tag: 'Analysis',
+    title: 'Form analysis',
+    body: 'Joint angle, repetitions and left against right symmetry read as the movement happens.',
+  },
+  {
+    tag: 'Wireless',
+    title: 'Bluetooth',
+    body: 'Pairs straight to the clinician app and streams live.',
+  },
+  {
+    tag: 'History',
+    title: 'Session records',
+    body: 'Every session stored against the patient record for review.',
+  },
 ]
 
 export function Features() {
@@ -16,6 +32,9 @@ export function Features() {
           <div className="center-block">
             <span className="eyebrow">The hardware</span>
             <h2 className="section-head">What is inside PL1</h2>
+            <p className="lede">
+              PL1 is the sensor itself: a small unit that straps to the limb and does the measuring.
+            </p>
           </div>
         </Reveal>
 
@@ -24,7 +43,7 @@ export function Features() {
             <div className="hero-stage" style={{ marginBlockStart: 0 }}>
               <Image
                 src="/renders/pl1-front.png"
-                alt="Front view of the PL1 sensor showing the teal status ring on the matt-black housing."
+                alt="Front view of the PL1 sensor showing the teal status ring on the matt black housing."
                 width={824}
                 height={1076}
                 sizes="(max-width: 60rem) 70vw, 22rem"

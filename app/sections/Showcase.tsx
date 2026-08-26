@@ -22,7 +22,7 @@ export function Showcase() {
             <span className="eyebrow">In session</span>
             <h2 className="section-head">Reading the movement</h2>
             <p className="lede">
-              The exercise and the app, from the same take — so you can watch the numbers move with
+              The exercise and the app, from the same take, so you can watch the numbers move with
               the limb.
             </p>
           </div>

@@ -7,18 +7,18 @@ import { Reveal } from '../components/Reveal'
 const STEPS = [
   {
     n: 'Step 01',
-    title: 'Wear the sensors',
-    body: 'One on each limb, placed the same way every time. They pair over Bluetooth in seconds — no cameras, no markers.',
+    title: 'Place the sensors',
+    body: 'One on each limb, in the same spot every time. They pair over Bluetooth in seconds. No cameras, no markers.',
   },
   {
     n: 'Step 02',
-    title: 'Move',
-    body: 'Work through the exercise as normal. The IMU captures orientation continuously, through every repetition.',
+    title: 'Do the exercise',
+    body: 'Work through it as normal. The sensors track orientation continuously, through every repetition.',
   },
   {
     n: 'Step 03',
-    title: 'See the form',
-    body: 'Joint angle and left-against-right symmetry resolve live on screen, and are kept against the patient record.',
+    title: 'Read the result',
+    body: 'Joint angle and left against right symmetry resolve live on screen, and are saved to the patient record.',
   },
 ]
 
@@ -32,7 +32,6 @@ export function HowItWorks() {
 
     const observer = new IntersectionObserver(
       entries => {
-        // The step nearest the middle of the viewport wins.
         const visible = entries
           .filter(e => e.isIntersecting)
           .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0]
@@ -54,7 +53,7 @@ export function HowItWorks() {
         <Reveal>
           <div className="center-block">
             <span className="eyebrow">How PL1 works</span>
-            <h2 className="section-head">Three steps, no setup</h2>
+            <h2 className="section-head">How a session runs</h2>
           </div>
         </Reveal>
 

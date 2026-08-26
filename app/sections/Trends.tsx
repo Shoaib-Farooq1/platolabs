@@ -5,14 +5,14 @@ const TRENDS = [
   {
     src: '/screens/bicep-curls-trend.jpg',
     title: 'Bicep curls',
-    note: 'Limb symmetry + range of motion',
-    alt: 'Bicep curls trend screen: limb symmetry index over time, range of motion for left and right, and change since the first session.',
+    note: 'Symmetry and range of motion',
+    alt: 'Bicep curls trend screen showing limb symmetry over time, range of motion for left and right, and the change since the first session.',
   },
   {
     src: '/screens/leg-extensions-trend.jpg',
     title: 'Leg extensions',
-    note: 'Limb symmetry + range of motion',
-    alt: 'Leg extensions trend screen: limb symmetry index over time, range of motion for left and right, and change since the first session.',
+    note: 'Symmetry and range of motion',
+    alt: 'Leg extensions trend screen showing limb symmetry over time, range of motion for left and right, and the change since the first session.',
   },
 ]
 
@@ -23,10 +23,10 @@ export function Trends() {
         <Reveal>
           <div className="center-block">
             <span className="eyebrow">Across sessions</span>
-            <h2 className="section-head">Progress you can plot</h2>
+            <h2 className="section-head">Session after session</h2>
             <p className="lede">
-              Every session stacks into a trend — limb symmetry against the 90% threshold, range of
-              motion side by side, and the change since the first reading.
+              Every session stacks into a trend: how close the injured limb is to the healthy one,
+              range of motion side by side, and how far things have moved since the first reading.
             </p>
           </div>
         </Reveal>
