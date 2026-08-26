@@ -14,19 +14,49 @@ const spaceGrotesk = Space_Grotesk({
   variable: '--font-space-grotesk',
 })
 
+const SITE = 'https://platolabs.co.uk'
+const DESCRIPTION =
+  'PL1 is a wearable sensor system that measures exercise movement in real time, giving clinics and patients objective feedback through recovery, training and performance.'
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE),
   title: 'PlatoLabs',
-  description:
-    'PL1 is a wearable sensor that measures exercise movement in real time, giving clinics and patients objective feedback through recovery, training and performance.',
+  description: DESCRIPTION,
+  applicationName: 'PlatoLabs',
+  alternates: { canonical: '/' },
   icons: {
     icon: '/logo.png',
     apple: '/logo.png',
   },
   openGraph: {
     title: 'PlatoLabs',
-    description: 'PL1 is a wearable sensor that makes exercise movement measurable.',
+    siteName: 'PlatoLabs',
+    description: DESCRIPTION,
+    url: SITE,
     type: 'website',
   },
+  twitter: {
+    card: 'summary',
+    title: 'PlatoLabs',
+    description: DESCRIPTION,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large' },
+  },
+}
+
+/* Tells search engines the site's name outright, rather than leaving them to
+   infer it from a title they may have cached long ago. */
+const ORG_JSONLD = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'PlatoLabs',
+  alternateName: 'PlatoLabs PL1',
+  url: SITE,
+  logo: `${SITE}/logo.png`,
+  description: DESCRIPTION,
 }
 
 export default function RootLayout({
@@ -36,7 +66,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
-      <body>{children}</body>
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(ORG_JSONLD) }}
+        />
+        {children}
+      </body>
     </html>
   )
 }

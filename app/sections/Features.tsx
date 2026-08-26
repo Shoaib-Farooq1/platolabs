@@ -33,7 +33,7 @@ export function Features() {
             <span className="eyebrow">The hardware</span>
             <h2 className="section-head">What is inside PL1</h2>
             <p className="lede">
-              PL1 is the sensor itself: a small unit that straps to the limb and does the measuring.
+              PL1 is the hardware: sensor units worn on both limbs at once, streaming to the clinician app.
             </p>
           </div>
         </Reveal>

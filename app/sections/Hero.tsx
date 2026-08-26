@@ -16,8 +16,8 @@ export function Hero() {
 
           <Reveal delay={0.16}>
             <p className="lede">
-              PL1 is a wearable sensor that turns movement into objective data, live, wherever the
-              work happens.
+              PL1 is a wearable sensor system that turns movement into objective data, live,
+              wherever the work happens.
             </p>
           </Reveal>
 
@@ -40,7 +40,7 @@ export function Hero() {
           <div className="hero-stage">
             <Image
               src="/renders/pl1-angle.png"
-              alt="The PL1 wearable sensor, a compact matt black unit with a teal indicator ring and a USB-C port."
+              alt="A PL1 sensor unit, a compact matt black housing with a teal indicator ring and a USB-C port."
               width={1263}
               height={1022}
               sizes="(max-width: 60rem) 80vw, 34rem"
