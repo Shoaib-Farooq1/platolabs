@@ -10,7 +10,7 @@ export function TryIt() {
             <span className="eyebrow">Try it</span>
             <h2 className="section-head">Drag to measure</h2>
             <p className="lede">
-              This is the reading PL1 takes, and the threshold it judges against. Move the arm and
+              This is the reading PL1 takes, and the threshold it&apos;s measured against. Move the arm and
               watch a limb go from within range to a flagged deficit.
             </p>
           </div>

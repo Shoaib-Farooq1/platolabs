@@ -25,7 +25,7 @@ export function Trends() {
             <span className="eyebrow">Across sessions</span>
             <h2 className="section-head">Session after session</h2>
             <p className="lede">
-              Every session stacks into a trend: how close the injured limb is to the healthy one,
+              Every session adds to a trend: how close the injured limb is to the healthy one,
               range of motion side by side, and how far things have moved since the first reading.
             </p>
           </div>

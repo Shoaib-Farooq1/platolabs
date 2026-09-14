@@ -33,8 +33,8 @@ export function Features() {
             <span className="eyebrow">The hardware</span>
             <h2 className="section-head">What&apos;s included</h2>
             <p className="lede">
-              Sensor units worn on both limbs at once, streaming to the clinician app. We are
-              still adding to what PL1 measures.
+              Sensor units worn on both limbs at once, streaming to the clinician app. We&apos;re
+              actively expanding what PL1 measures.
             </p>
           </div>
         </Reveal>

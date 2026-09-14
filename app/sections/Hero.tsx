@@ -16,8 +16,8 @@ export function Hero() {
 
           <Reveal delay={0.16}>
             <p className="lede">
-              PL1 is a wearable sensor system that turns movement into objective data while the
-              session is happening.
+              PL1 is a wearable sensor system that turns physiotherapy exercises into objective
+              data in real time.
             </p>
           </Reveal>
 

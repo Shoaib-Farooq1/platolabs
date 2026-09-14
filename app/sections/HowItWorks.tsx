@@ -18,7 +18,7 @@ const STEPS = [
   {
     n: 'Step 03',
     title: 'Read the result',
-    body: 'Joint angle and left against right symmetry resolve live on screen, and are saved to the patient record.',
+    body: 'Joint angle and left against right symmetry appear live on screen, and are saved to the patient record.',
   },
 ]
 

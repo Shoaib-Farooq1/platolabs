@@ -4,7 +4,7 @@ import { Reveal } from '../components/Reveal'
 /* Keyed to the cut points in /public/demo/app-demo.mp4 (0.6x speed, hard cuts).
    Re-cut the clip and these values move with it. */
 const STEPS: DemoStep[] = [
-  { at: 0, label: 'Open a patient and their prescribed exercises' },
+  { at: 0, label: 'Select a patient and their prescribed exercises' },
   { at: 2.0, label: 'Sensor placement, three session modes, and past readings' },
   { at: 4.83, label: 'Bicep curl trend: symmetry and range across sessions' },
   { at: 8.0, label: 'Leg extension, set up the same way' },
@@ -21,8 +21,8 @@ export function AppDemo() {
             <span className="eyebrow">The clinician app</span>
             <h2 className="section-head">See it in action</h2>
             <p className="lede">
-              Open a patient, run a session, read the trend, add the next referral. All on the iPad
-              already in the room.
+              Select a patient's profile, run a session, read the trend, and add the next referral.
+              All on the iPad already in the room.
             </p>
           </div>
         </Reveal>

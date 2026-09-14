@@ -14,9 +14,9 @@ const GROUPS = [
     eyebrow: 'For patients',
     title: 'Recovery & performance',
     points: [
-      'Know a repetition was done correctly',
+      'Confirm each repetition is performed correctly',
       'Watch range of motion improve week to week',
-      'Return to sport on evidence, not guesswork',
+      'Return to daily activity or sport on evidence, not guesswork',
     ],
   },
 ]

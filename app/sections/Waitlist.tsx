@@ -68,7 +68,7 @@ export function Waitlist() {
                   onChange={e => setForm({ ...form, location: e.target.value })} />
               </div>
               <div className="field">
-                <label htmlFor="wl-subject">Subject</label>
+                <label htmlFor="wl-subject">Who you are</label>
                 <input id="wl-subject" name="subject" placeholder="Clinician / Investor / Researcher" value={form.subject}
                   onChange={e => setForm({ ...form, subject: e.target.value })} />
               </div>

@@ -9,7 +9,7 @@ export function Why() {
             <span className="eyebrow">The problem</span>
             <h2 className="section-head">Recorded, but not measured</h2>
             <p className="lede">
-              Sessions get written up, but rarely benchmarked. Notes capture what was done, not how
+              Physiotherapy sessions get recorded in notes, but rarely benchmarked. Notes capture what was done, not how
               well it was done, and without an objective reading to compare against, changes in
               range and symmetry go unnoticed until they matter.
             </p>
