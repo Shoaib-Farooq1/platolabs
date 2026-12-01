@@ -900,10 +900,53 @@ button, input, textarea, select { font: inherit; color: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem 2rem;
-  padding-block: 2.75rem;
+  padding-block: 2.5rem 1.75rem;
+}
+
+/* Second row: our copyright on one side, the UCL endorsement on the other, so
+   the endorsement never sits beside our own wordmark. */
+.footer-base {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  padding-block: 1.5rem 2.5rem;
+  border-top: 1px solid rgb(255 255 255 / 0.12);
+}
+
+.endorsement {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+@media (min-width: 40rem) {
+  .endorsement { align-items: flex-end; }
+}
+
+.endorsement-label {
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgb(255 255 255 / 0.55);
+}
+
+/* Sized to stay smaller than the PlatoLabs wordmark on BOTH axes, which is the
+   licence condition (Schedule 3) and the UCL brand rule. Ours renders about
+   157x44; this renders about 141x22. Do not scale this up, recolour it or crop
+   it. */
+.endorsement-mark {
+  inline-size: auto;
+  block-size: 22px;
+  max-inline-size: 100%;
 }
 
 .site-footer .wordmark-text { color: #fff; }
+
+.site-footer .wordmark img { inline-size: 2.75rem; }
 
 .footer-copy { font-size: 0.8125rem; color: rgb(255 255 255 / 0.55); }
 

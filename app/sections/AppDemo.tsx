@@ -21,7 +21,7 @@ export function AppDemo() {
             <span className="eyebrow">The clinician app</span>
             <h2 className="section-head">See it in action</h2>
             <p className="lede">
-              Select a patient's profile, run a session, read the trend, and add the next referral.
+              Select a patient&apos;s profile, run a session, read the trend, and add the next referral.
               All on the iPad already in the room.
             </p>
           </div>
