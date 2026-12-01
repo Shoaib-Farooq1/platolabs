@@ -63,7 +63,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 6rem;
+  scroll-padding-top: 7rem;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -249,8 +249,16 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .header-inner {
   display: flex;
   align-items: center;
-  gap: 2rem;
-  block-size: 5rem;
+  gap: 1.5rem;
+  block-size: 4.75rem;
+}
+
+@media (min-width: 60rem) {
+  .header-inner { gap: 2rem; block-size: 5.25rem; }
+}
+
+@media (min-width: 75rem) {
+  .header-inner { block-size: 5.5rem; }
 }
 
 .wordmark {
@@ -262,13 +270,29 @@ button, input, textarea, select { font: inherit; color: inherit; }
 
 .wordmark img { inline-size: 2.25rem; block-size: auto; }
 
+@media (min-width: 60rem) {
+  .wordmark img { inline-size: 2.75rem; }
+}
+
+@media (min-width: 75rem) {
+  .wordmark img { inline-size: 3.5rem; }
+}
+
 .wordmark-text {
   font-family: var(--font-space-grotesk), sans-serif;
   font-weight: 700;
-  font-size: 1.375rem;
+  font-size: 1.5rem;
   letter-spacing: -0.015em;
   color: var(--ink);
   line-height: 1;
+}
+
+@media (min-width: 60rem) {
+  .wordmark-text { font-size: 1.75rem; }
+}
+
+@media (min-width: 75rem) {
+  .wordmark-text { font-size: 2.25rem; }
 }
 
 .header-nav {
@@ -294,10 +318,47 @@ button, input, textarea, select { font: inherit; color: inherit; }
 }
 .header-nav a:hover { color: var(--ink); border-bottom-color: var(--teal); }
 
-.header-cta { padding: 0.75rem 1.5rem; margin-inline-start: auto; }
+/* Sits in the opposite corner to our wordmark and stays smaller than it on
+   BOTH axes, which is the licence condition (Schedule 3) and the UCL brand
+   rule. Desktop renders about 192x30 against our 233x46; mobile about 128x20
+   against our 160x32. Never scale this past our wordmark, recolour it or crop
+   it. */
+.endorsement {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  margin-inline-start: auto;
+  flex-shrink: 0;
+}
 
 @media (min-width: 60rem) {
-  .header-cta { margin-inline-start: 0; }
+  .endorsement { margin-inline-start: 0; }
+}
+
+.endorsement-label {
+  font-size: 0.5625rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  white-space: nowrap;
+  margin-inline-end: -0.14em;
+}
+
+.endorsement-mark {
+  inline-size: auto;
+  block-size: 20px;
+  max-inline-size: 100%;
+}
+
+@media (min-width: 60rem) {
+  .endorsement-label { font-size: 0.625rem; }
+  .endorsement-mark { block-size: 24px; }
+}
+
+@media (min-width: 75rem) {
+  .endorsement-mark { block-size: 30px; }
 }
 
 /* ─── Hero ────────────────────────────────────────────────────────────────── */
@@ -900,53 +961,10 @@ button, input, textarea, select { font: inherit; color: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem 2rem;
-  padding-block: 2.5rem 1.75rem;
-}
-
-/* Second row: our copyright on one side, the UCL endorsement on the other, so
-   the endorsement never sits beside our own wordmark. */
-.footer-base {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem 2rem;
-  padding-block: 1.5rem 2.5rem;
-  border-top: 1px solid rgb(255 255 255 / 0.12);
-}
-
-.endorsement {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.5rem;
-}
-
-@media (min-width: 40rem) {
-  .endorsement { align-items: flex-end; }
-}
-
-.endorsement-label {
-  font-size: 0.625rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: rgb(255 255 255 / 0.55);
-}
-
-/* Sized to stay smaller than the PlatoLabs wordmark on BOTH axes, which is the
-   licence condition (Schedule 3) and the UCL brand rule. Ours renders about
-   157x44; this renders about 141x22. Do not scale this up, recolour it or crop
-   it. */
-.endorsement-mark {
-  inline-size: auto;
-  block-size: 22px;
-  max-inline-size: 100%;
+  padding-block: 2.75rem;
 }
 
 .site-footer .wordmark-text { color: #fff; }
-
-.site-footer .wordmark img { inline-size: 2.75rem; }
 
 .footer-copy { font-size: 0.8125rem; color: rgb(255 255 255 / 0.55); }
 

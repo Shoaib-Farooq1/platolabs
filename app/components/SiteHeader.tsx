@@ -24,7 +24,7 @@ export function SiteHeader() {
     <header className="site-header" data-scrolled={scrolled}>
       <div className="shell header-inner">
         <a href="#top" className="wordmark" aria-label="PlatoLabs home">
-          <Image src="/logo.png" alt="" width={72} height={64} />
+          <Image src="/logo.png" alt="" width={72} height={64} priority />
           <span className="wordmark-text">PlatoLabs</span>
         </a>
 
@@ -36,9 +36,21 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <a href="#waitlist" className="btn btn-primary header-cta">
-          Join Waitlist
-        </a>
+        {/* Opposite corner to our wordmark and smaller than it, per the Hatchery
+            licence Schedule 3. The artwork is exactly as supplied by UCL:
+            uncropped, unrecoloured, unaltered. */}
+        <div className="endorsement">
+          <span className="endorsement-label">Supported by</span>
+          <Image
+            src="/partners/ucl-innovation-enterprise-purple.webp"
+            alt="UCL Innovation and Enterprise"
+            width={2000}
+            height={312}
+            sizes="(max-width: 60rem) 128px, 192px"
+            className="endorsement-mark"
+            priority
+          />
+        </div>
       </div>
     </header>
   )
